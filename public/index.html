@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>TaskFlow</h1>
+  </header>
+
+  <main>
+    <form id="create-form" class="create-form">
+      <input type="text" id="title-input" placeholder="Task title" required>
+      <select id="assignee-input">
+        <option value="">Unassigned</option>
+      </select>
+      <input type="date" id="due-date-input">
+      <button type="submit">Add task</button>
+      <div id="title-error" class="error" hidden>Title is required.</div>
+    </form>
+
+    <div class="filters">
+      <select id="assignee-filter">
+        <option value="">All assignees</option>
+        <option value="unassigned">Unassigned</option>
+      </select>
+      <select id="status-filter">
+        <option value="">All statuses</option>
+      </select>
+    </div>
+
+    <div id="board" class="board"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
